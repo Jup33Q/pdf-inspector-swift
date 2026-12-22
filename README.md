@@ -1,4 +1,10 @@
-# PdfInspectorSwift
+```text
+█▀█▄   █▄ ▄██ ▀██▀                         ██            ▄▀█▄       █   ▄██  █
+█ ▄█ ███ ▄██▄  ██  ███▄ █▀█ ▄███ ▄██▄ ▄██▄ ███ ▄██▄  ███ █▄  ▄▄ ▄█ ██  ▄██▄ ███▀
+█▀▀ ██ █  ██   ██  █ ██ ▀█▄ ██ █ ████ █    ██  ██ █  █    ▀█▄ ███▀  █   ██   █
+█   ▀█▄█  ██  ▄██▄ █ ██ █▄█ ██▄█ ▀█▄▀ ▀▄█▀ ▀██▀▀█▄█  █   ▀▄█▀ █▀█  ██▄  █▀   ███
+                            ██
+```
 
 SwiftPM bindings for [firecrawl/pdf-inspector](https://github.com/firecrawl/pdf-inspector)
 (crates.io release, pinned `~1.17`) — PDF classification (text-based / scanned /
